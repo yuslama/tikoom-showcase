@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" role="img" aria-labelledby="title desc">
+<title id="title">Tikoom | Peer-to-peer architecture</title><desc id="desc">SwiftUI features call domain services, SwiftData and Keychain store state, the mesh sends over Bluetooth and Wi-Fi Aware to available peers; mapping uses separate local resources and online services.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#536577"/></marker></defs>
+<rect width="1100" height="760" rx="18" fill="#F8FAFC"/>
+<rect x="30" y="31" width="8" height="48" rx="4" fill="#168A89"/>
+<text x="52" y="54" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#172B3A">Tikoom | Peer-to-peer architecture</text>
+<text x="53" y="79" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Group communication is local; mapping has a distinct online preparation path.</text>
+<rect x="30" y="104" width="760" height="575" rx="14" fill="#FFFFFF" stroke="#B4C2CF" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="44" y="127" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.1" fill="#526477">IPHONE A · LOCAL APPLICATION</text>
+<rect x="810" y="104" width="260" height="575" rx="14" fill="#FFFFFF" stroke="#B4C2CF" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="824" y="127" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.1" fill="#526477">CONNECTIVITY / RESOURCES</text>
+<path d="M410 215 L410 237 L266 237 L266 257" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="266,257 270.5,247.0 261.5,247.0" fill="#536577"/>
+<path d="M479 301 L514 301" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="514,301 504.0,296.5 504.0,305.5" fill="#536577"/>
+<polygon points="479,301 489.0,305.5 489.0,296.5" fill="#536577"/>
+<path d="M266 346 L266 390" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="266,390 270.5,380.0 261.5,380.0" fill="#536577"/>
+<polygon points="266,346 261.5,356.0 270.5,356.0" fill="#536577"/>
+<rect x="201.35" y="355" width="129.3" height="19" rx="4" fill="#F8FAFC"/>
+<text x="266" y="369" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#475569">payload / receipt</text>
+<path d="M640 215 L640 246 L780 246 L780 434 L766 434" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="766,434 776.0,438.5 776.0,429.5" fill="#536577"/>
+<path d="M266 479 L266 501 L153 501 L153 524" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="153,524 157.5,514.0 148.5,514.0" fill="#536577"/>
+<path d="M266 479 L266 501 L373 501 L373 524" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="373,524 377.5,514.0 368.5,514.0" fill="#536577"/>
+<path d="M252 575 L259 575 L259 649 L802 649 L802 320 L832 320" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="832,320 822.0,315.5 822.0,324.5" fill="#536577"/>
+<polygon points="252,575 262.0,579.5 262.0,570.5" fill="#536577"/>
+<path d="M479 575 L492 575 L492 665 L818 665 L818 352 L832 352" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="832,352 822.0,347.5 822.0,356.5" fill="#536577"/>
+<polygon points="479,575 489.0,579.5 489.0,570.5" fill="#536577"/>
+<path d="M640 479 L640 524" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="640,524 644.5,514.0 635.5,514.0" fill="#536577"/>
+<path d="M766 575 L832 575" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polygon points="832,575 822.0,570.5 822.0,579.5" fill="#536577"/>
+<polygon points="766,575 776.0,579.5 776.0,570.5" fill="#536577"/>
+<rect x="54" y="143" width="712" height="72" rx="11" fill="#E6F3F1" stroke="#168A89" stroke-width="1.7"/>
+<text x="410.0" y="169" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">SwiftUI + feature view models</text>
+<text x="410.0" y="191" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Groups · Chat · Alerts · Map · Meeting points</text>
+<rect x="54" y="257" width="425" height="89" rx="11" fill="#FFFFFF" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="266.5" y="283" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">Domain services</text>
+<text x="266.5" y="305" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Chat / outbox · presence · group join</text>
+<text x="266.5" y="322" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Location updates · alerts · meeting points</text>
+<rect x="514" y="257" width="252" height="89" rx="11" fill="#FFFFFF" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="640.0" y="283" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">SwiftData + Keychain</text>
+<text x="640.0" y="305" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Messages, receipts, group state</text>
+<text x="640.0" y="322" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Local group key storage</text>
+<rect x="54" y="390" width="425" height="89" rx="11" fill="#E6F3F1" stroke="#168A89" stroke-width="1.7"/>
+<text x="266.5" y="416" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">Mesh service</text>
+<text x="266.5" y="438" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Envelope creation / receive dispatch</text>
+<text x="266.5" y="455" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Keyed payload protection + dedup</text>
+<rect x="514" y="390" width="252" height="89" rx="11" fill="#FFFFFF" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="640.0" y="416" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">Map &amp; positioning</text>
+<text x="640.0" y="438" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Mapbox · MapKit search</text>
+<text x="640.0" y="455" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">CoreLocation · Nearby Interaction</text>
+<rect x="54" y="524" width="198" height="105" rx="11" fill="#FFFFFF" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="153.0" y="550" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">CoreBluetooth</text>
+<text x="153.0" y="572" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Advertise + scan</text>
+<text x="153.0" y="589" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Fragment / relay</text>
+<text x="153.0" y="606" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Bounded flooding</text>
+<rect x="268" y="524" width="211" height="105" rx="11" fill="#FFFFFF" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="373.5" y="550" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">Wi-Fi Aware</text>
+<text x="373.5" y="572" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Optional paired peers</text>
+<text x="373.5" y="589" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Compatible iPhones</text>
+<text x="373.5" y="606" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Transport integration</text>
+<rect x="514" y="524" width="252" height="105" rx="11" fill="#FFFFFF" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="640.0" y="550" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">Offline map resources</text>
+<text x="640.0" y="572" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Stored venue tiles / styles</text>
+<text x="640.0" y="589" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Local saved places / history</text>
+<rect x="832" y="282" width="216" height="110" rx="11" fill="#EEF2F7" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="940.0" y="308" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">Nearby iPhones</text>
+<text x="940.0" y="330" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Direct / relayed packets</text>
+<text x="940.0" y="347" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Delivery receipts</text>
+<text x="940.0" y="364" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Available peer paths</text>
+<rect x="832" y="524" width="216" height="105" rx="11" fill="#EEF2F7" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="940.0" y="550" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">Online map services</text>
+<text x="940.0" y="572" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Venue preparation</text>
+<text x="940.0" y="589" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Online place search</text>
+<text x="940.0" y="606" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Not the chat path</text>
+<line x1="32" y1="704" x2="1068" y2="704" stroke="#CBD5E1"/>
+<text x="32" y="728" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Solid: local data or peer flow  ·  Dashed: online map preparation/search  ·  Connectivity and delivery are conditional.</text>
+</svg>
